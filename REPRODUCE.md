@@ -186,6 +186,11 @@ Changes nothing explains:
 
 The code that builds this repository was written with AI tools. No model output is used as legal text.
 
+This repository was built on 2026-10-28 with an AI coding tool, working from a brief by the user at
+Lexifina: a private "git for law" repository for Greenland to the same standard as Lexifina's other corpora. One session
+researched the source and the acts and wrote the first builder; it was stopped by a usage limit, and a second session, the
+model, finished the builder, the checks and the documentation.
+
 The models:
 
 - **Wrote all the code and text in this repository:** `tools/build.py`, `tools/glparse.py`, `tools/glfetch.py`,

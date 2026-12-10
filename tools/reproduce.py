@@ -288,10 +288,10 @@ Changes nothing explains:
 
 ## What an AI model did
 
-This repository was built on {today} in **Claude Code**, Anthropic's coding tool, working from a brief by the user at
+This repository was built on {today} with an AI coding tool, working from a brief by the user at
 Lexifina: a private "git for law" repository for Greenland to the same standard as Lexifina's other corpora. One session
 researched the source and the acts and wrote the first builder; it was stopped by a usage limit, and a second session, the
-model **Claude Opus 5.5** (model id `claude-opus-5-5`), finished the builder, the checks and the documentation.
+model, finished the builder, the checks and the documentation.
 
 The models:
 
